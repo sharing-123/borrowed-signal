@@ -12,7 +12,7 @@
   <a href="LICENSE"><img src="https://img.shields.io/badge/License-MIT-1f4fc4?style=for-the-badge&labelColor=081130" alt="MIT licence"></a>
 </p>
 
-<p align="center">Lies Dina Liastuti <a href="https://orcid.org/0000-0002-0489-3665"><img src="https://img.shields.io/badge/ORCID-0000--0002--0489--3665-a6ce39?logo=orcid&logoColor=white" alt="ORCID 0000-0002-0489-3665"></a> &nbsp; Muhammad Allam Rafi <a href="https://orcid.org/0009-0000-3771-4486"><img src="https://img.shields.io/badge/ORCID-0009--0000--3771--4486-a6ce39?logo=orcid&logoColor=white" alt="ORCID 0009-0000-3771-4486"></a> &nbsp; Averina Geffanie Suwana <a href="https://orcid.org/0000-0002-8514-7196"><img src="https://img.shields.io/badge/ORCID-0000--0002--8514--7196-a6ce39?logo=orcid&logoColor=white" alt="ORCID 0000-0002-8514-7196"></a></p>
+<p align="center">Lies Dina Liastuti <a href="https://orcid.org/0000-0002-0489-3665"><img src="https://img.shields.io/badge/ORCID-0000--0002--0489--3665-a6ce39?logo=orcid&logoColor=white" alt="ORCID 0000-0002-0489-3665"></a><br>Muhammad Allam Rafi <a href="https://orcid.org/0009-0000-3771-4486"><img src="https://img.shields.io/badge/ORCID-0009--0000--3771--4486-a6ce39?logo=orcid&logoColor=white" alt="ORCID 0009-0000-3771-4486"></a><br>Averina Geffanie Suwana <a href="https://orcid.org/0000-0002-8514-7196"><img src="https://img.shields.io/badge/ORCID-0000--0002--8514--7196-a6ce39?logo=orcid&logoColor=white" alt="ORCID 0000-0002-8514-7196"></a></p>
 
 <p align="center"><a href="#the-question">Question</a> &nbsp;·&nbsp; <a href="#what-came-back">Result</a> &nbsp;·&nbsp; <a href="#walk-through-it">Gallery</a> &nbsp;·&nbsp; <a href="#test-your-own-genes">Your own genes</a> &nbsp;·&nbsp; <a href="#how-it-was-done">Method</a> &nbsp;·&nbsp; <a href="#what-this-does-not-show">Limits</a> &nbsp;·&nbsp; <a href="#check-it-yourself">Check it</a></p>
 
@@ -52,24 +52,24 @@ These data do not show that the genes are better markers of sepsis. The interval
 
 <table>
 <tr>
-<td width="50%"><img src="assets/body.webp" width="100%" alt="A translucent body with ruby vessels inside a gold dial, crossed by an electrocardiogram"><br><sub><b>The heart.</b> The trace is drawn by hand to show a raised ST segment and carries no patient's data.</sub></td>
-<td width="50%"><img src="assets/stream.webp" width="100%" alt="An open blood vessel with red cells, neutrophils and lymphocytes"><br><sub><b>The blood.</b> A plain balance of neutrophil and lymphocyte genes already reached an AUC of 0.73 for infarction.</sub></td>
+<td width="50%"><img src="assets/body.webp" width="100%" alt="A translucent body with ruby vessels inside a gold dial, crossed by an electrocardiogram"><br><sub><i>The heart.</i> The trace is drawn by hand to show a raised ST segment and carries no patient's data.</sub></td>
+<td width="50%"><img src="assets/stream.webp" width="100%" alt="An open blood vessel with red cells, neutrophils and lymphocytes"><br><sub><i>The blood.</i> A plain balance of neutrophil and lymphocyte genes already reached an AUC of 0.73 for infarction.</sub></td>
 </tr>
 <tr>
-<td><img src="assets/library.webp" width="100%" alt="A helix of 739 beads circled by 267 small books"><br><sub><b>The claims.</b> 739 genes on the helix and 267 articles around it. MMP9 appears in 28 of them.</sub></td>
-<td><img src="assets/matching.webp" width="100%" alt="Pairs of ruby and pearl columns on a tray"><br><sub><b>The control.</b> Each published gene is set against unpublished genes from the same box of expression and variance.</sub></td>
+<td><img src="assets/library.webp" width="100%" alt="A helix of 739 beads circled by 267 small books"><br><sub><i>The claims.</i> 739 genes on the helix and 267 articles around it. MMP9 appears in 28 of them.</sub></td>
+<td><img src="assets/matching.webp" width="100%" alt="Pairs of ruby and pearl columns on a tray"><br><sub><i>The control.</i> Each published gene is set against unpublished genes from the same box of expression and variance.</sub></td>
 </tr>
 <tr>
-<td><img src="assets/sealed.webp" width="100%" alt="Thirteen gold leaves in a glass vault closed by a ruby seal"><br><sub><b>The seal.</b> Thirteen files were hashed before the last three cohorts were analysed.</sub></td>
-<td><img src="assets/external.webp" width="100%" alt="Three glass columns filled with ruby, sapphire and gold beads"><br><sub><b>The test.</b> 596 genes in each column, as high as their AUC. On the live page you can look up any of them.</sub></td>
+<td><img src="assets/sealed.webp" width="100%" alt="Thirteen gold leaves in a glass vault closed by a ruby seal"><br><sub><i>The seal.</i> Thirteen files were hashed before the last three cohorts were analysed.</sub></td>
+<td><img src="assets/external.webp" width="100%" alt="Three glass columns filled with ruby, sapphire and gold beads"><br><sub><i>The test.</i> 596 genes in each column, as high as their AUC. On the live page you can look up any of them.</sub></td>
 </tr>
 <tr>
-<td><img src="assets/margin.webp" width="100%" alt="Gold and sapphire rods beyond a red glass gate"><br><sub><b>The margin.</b> The rods are 95% confidence intervals. None of them reaches the red gate at −0.02.</sub></td>
-<td><img src="assets/panels.webp" width="100%" alt="Beads above and below a tilted sheet of glass"><br><sub><b>The panels.</b> 190 gene panels. In 83% the score was better for sepsis, though random panels did so in 79%.</sub></td>
+<td><img src="assets/margin.webp" width="100%" alt="Gold and sapphire rods beyond a red glass gate"><br><sub><i>The margin.</i> The rods are 95% confidence intervals. None of them reaches the red gate at −0.02.</sub></td>
+<td><img src="assets/panels.webp" width="100%" alt="Beads above and below a tilted sheet of glass"><br><sub><i>The panels.</i> 190 gene panels. In 83% the score was better for sepsis, though random panels did so in 79%.</sub></td>
 </tr>
 <tr>
-<td><img src="assets/leukocytes.webp" width="100%" alt="Beads sinking around a glass column"><br><sub><b>The source.</b> After adjustment for white cells the mean AUC for infarction fell from 0.63 to 0.52.</sub></td>
-<td><img src="assets/mmp25.webp" width="100%" alt="A ruby that loses its colour inside a gold dial"><br><sub><b>The last gene.</b> MMP25 was the only published gene that looked faithful to infarction. In new cohorts it was not.</sub></td>
+<td><img src="assets/leukocytes.webp" width="100%" alt="Beads sinking around a glass column"><br><sub><i>The source.</i> After adjustment for white cells the mean AUC for infarction fell from 0.63 to 0.52.</sub></td>
+<td><img src="assets/mmp25.webp" width="100%" alt="A ruby that loses its colour inside a gold dial"><br><sub><i>The last gene.</i> MMP25 was the only published gene that looked faithful to infarction. In new cohorts it was not.</sub></td>
 </tr>
 </table>
 
@@ -165,11 +165,11 @@ The tests recompute the main estimates from the gene tables and compare them wit
 <tr>
 <td width="68%">
 
-**Citation.** Liastuti LD, Rafi MA, Suwana AG. Published blood-gene markers of myocardial infarction perform at least as well for sepsis and trauma in an audit against matched random genes. 2026. GitHub offers the same entry under *Cite this repository*.
+Please cite this work as Liastuti LD, Rafi MA, Suwana AG. Published blood-gene markers of myocardial infarction perform at least as well for sepsis and trauma in an audit against matched random genes. 2026. GitHub offers the same entry under *Cite this repository*.
 
-**Credits.** Expression data come from the [Gene Expression Omnibus](https://www.ncbi.nlm.nih.gov/geo/) and the articles were found through [Europe PMC](https://europepmc.org/). The body and vessels are from the [HuBMAP Human Reference Atlas](https://humanatlas.io/3d-reference-library), CC BY 4.0, simplified and recoloured. The page uses [three.js](https://threejs.org/), Cormorant and Instrument Sans, whose licences are in [docs/vendor](docs/vendor).
+Expression data come from the [Gene Expression Omnibus](https://www.ncbi.nlm.nih.gov/geo/) and the articles were found through [Europe PMC](https://europepmc.org/). The body and vessels are from the [HuBMAP Human Reference Atlas](https://humanatlas.io/3d-reference-library), CC BY 4.0, simplified and recoloured. The page uses [three.js](https://threejs.org/), Cormorant and Instrument Sans, whose licences are in [docs/vendor](docs/vendor).
 
-**Licence.** Code and tables are under the [MIT licence](LICENSE).
+Code and tables are under the [MIT licence](LICENSE).
 
 </td>
 <td width="32%"><img src="assets/phone.webp" width="100%" alt="The same walk on a phone"></td>

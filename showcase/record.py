@@ -4,6 +4,7 @@ pip install playwright pillow       # uses the Chrome that is installed
 python showcase/record.py           # everything
 python showcase/record.py look      # contact sheets in .cache, to check the scenes
 python showcase/record.py banner external
+python showcase/shrink.py          # afterwards, for the README
 """
 
 import functools
