@@ -1,0 +1,20 @@
+cff-version: 1.2.0
+message: If you use these tables or this code, please cite the work below.
+title: Published blood-gene markers of myocardial infarction perform at least as well for sepsis and trauma in an audit against matched random genes
+type: dataset
+authors:
+  - family-names: Liastuti
+    given-names: Lies Dina
+    orcid: https://orcid.org/0000-0002-0489-3665
+  - family-names: Rafi
+    given-names: Muhammad Allam
+    orcid: https://orcid.org/0009-0000-3771-4486
+  - family-names: Suwana
+    given-names: Averina Geffanie
+    orcid: https://orcid.org/0000-0002-8514-7196
+repository-code: https://github.com/sharing-123/borrowed-signal
+url: https://sharing-123.github.io/borrowed-signal/
+license: MIT
+version: 1.0.0
+date-released: 2026-12-25
+keywords: [myocardial infarction, sepsis, trauma, gene expression, biomarkers, specificity]

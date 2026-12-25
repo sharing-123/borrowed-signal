@@ -1,0 +1,940 @@
+{
+ "development": {
+  "primary": {
+   "genes": 699,
+   "mi_gse48060": {
+    "published_mean_auc": 0.6281,
+    "matched_random_mean_auc": 0.5961,
+    "excess": 0.032,
+    "excess_ci95": [
+     -0.004,
+     0.0607
+    ],
+    "p_random_sets": 9.999000099990002e-05,
+    "random_sets_range95": [
+     0.5913,
+     0.601
+    ]
+   },
+   "mi_gse60993": {
+    "published_mean_auc": 0.7108,
+    "matched_random_mean_auc": 0.6583,
+    "excess": 0.0525,
+    "excess_ci95": [
+     0.0155,
+     0.0729
+    ],
+    "p_random_sets": 9.999000099990002e-05,
+    "random_sets_range95": [
+     0.6506,
+     0.6662
+    ]
+   },
+   "septic_shock_gse57065": {
+    "published_mean_auc": 0.7742,
+    "matched_random_mean_auc": 0.7314,
+    "excess": 0.0427,
+    "excess_ci95": [
+     0.0312,
+     0.0551
+    ],
+    "d": 0.0005,
+    "d_ci95": [
+     -0.0184,
+     0.03
+    ],
+    "p_random_sets": 9.999000099990002e-05,
+    "random_sets_range95": [
+     0.7212,
+     0.7419
+    ]
+   },
+   "stroke_gse16561": {
+    "published_mean_auc": 0.6729,
+    "matched_random_mean_auc": 0.6296,
+    "excess": 0.0433,
+    "excess_ci95": [
+     0.0254,
+     0.0628
+    ],
+    "d": 0.001,
+    "d_ci95": [
+     -0.0224,
+     0.0352
+    ],
+    "p_random_sets": 9.999000099990002e-05,
+    "random_sets_range95": [
+     0.6227,
+     0.6366
+    ]
+   }
+  },
+  "leukocyte_adjusted": {
+   "genes": 685,
+   "mi_gse48060": {
+    "published_mean_auc": 0.6635,
+    "matched_random_mean_auc": 0.6639,
+    "excess": -0.0005,
+    "excess_ci95": [
+     -0.0166,
+     0.0173
+    ],
+    "p_random_sets": 0.547945205479452,
+    "random_sets_range95": [
+     0.6568,
+     0.6711
+    ]
+   },
+   "mi_gse60993": {
+    "published_mean_auc": 0.6442,
+    "matched_random_mean_auc": 0.6396,
+    "excess": 0.0046,
+    "excess_ci95": [
+     -0.0135,
+     0.0196
+    ],
+    "p_random_sets": 0.11408859114088592,
+    "random_sets_range95": [
+     0.6325,
+     0.647
+    ]
+   },
+   "septic_shock_gse57065": {
+    "published_mean_auc": 0.7451,
+    "matched_random_mean_auc": 0.716,
+    "excess": 0.0292,
+    "excess_ci95": [
+     0.0169,
+     0.0472
+    ],
+    "d": 0.0271,
+    "d_ci95": [
+     0.0098,
+     0.0489
+    ],
+    "p_random_sets": 9.999000099990002e-05,
+    "random_sets_range95": [
+     0.7061,
+     0.7256
+    ]
+   },
+   "stroke_gse16561": {
+    "published_mean_auc": 0.622,
+    "matched_random_mean_auc": 0.6237,
+    "excess": -0.0018,
+    "excess_ci95": [
+     -0.0125,
+     0.01
+    ],
+    "d": -0.0038,
+    "d_ci95": [
+     -0.0206,
+     0.0138
+    ],
+    "p_random_sets": 0.7130286971302869,
+    "random_sets_range95": [
+     0.6176,
+     0.6299
+    ]
+   }
+  },
+  "without_leukocyte_markers": {
+   "genes": 685,
+   "mi_gse48060": {
+    "published_mean_auc": 0.6279,
+    "matched_random_mean_auc": 0.596,
+    "excess": 0.0319,
+    "excess_ci95": [
+     -0.003,
+     0.0592
+    ]
+   },
+   "mi_gse60993": {
+    "published_mean_auc": 0.7091,
+    "matched_random_mean_auc": 0.658,
+    "excess": 0.0511,
+    "excess_ci95": [
+     0.016,
+     0.0708
+    ]
+   },
+   "septic_shock_gse57065": {
+    "published_mean_auc": 0.774,
+    "matched_random_mean_auc": 0.7307,
+    "excess": 0.0432,
+    "excess_ci95": [
+     0.032,
+     0.056
+    ],
+    "d": 0.0018,
+    "d_ci95": [
+     -0.0166,
+     0.0305
+    ]
+   },
+   "stroke_gse16561": {
+    "published_mean_auc": 0.6711,
+    "matched_random_mean_auc": 0.629,
+    "excess": 0.042,
+    "excess_ci95": [
+     0.0246,
+     0.0608
+    ],
+    "d": 0.0005,
+    "d_ci95": [
+     -0.0228,
+     0.0339
+    ]
+   }
+  },
+  "at_least_2_articles": {
+   "genes": 194,
+   "mi_gse48060": {
+    "published_mean_auc": 0.653,
+    "matched_random_mean_auc": 0.6,
+    "excess": 0.053,
+    "excess_ci95": [
+     -0.0068,
+     0.0936
+    ]
+   },
+   "mi_gse60993": {
+    "published_mean_auc": 0.751,
+    "matched_random_mean_auc": 0.6608,
+    "excess": 0.0902,
+    "excess_ci95": [
+     0.0287,
+     0.1101
+    ]
+   },
+   "septic_shock_gse57065": {
+    "published_mean_auc": 0.8089,
+    "matched_random_mean_auc": 0.7383,
+    "excess": 0.0706,
+    "excess_ci95": [
+     0.0479,
+     0.0829
+    ],
+    "d": -0.001,
+    "d_ci95": [
+     -0.0299,
+     0.0427
+    ]
+   },
+   "stroke_gse16561": {
+    "published_mean_auc": 0.7179,
+    "matched_random_mean_auc": 0.6375,
+    "excess": 0.0803,
+    "excess_ci95": [
+     0.0468,
+     0.1012
+    ],
+    "d": 0.0087,
+    "d_ci95": [
+     -0.028,
+     0.0578
+    ]
+   }
+  },
+  "at_least_3_articles": {
+   "genes": 108,
+   "mi_gse48060": {
+    "published_mean_auc": 0.6658,
+    "matched_random_mean_auc": 0.6003,
+    "excess": 0.0655,
+    "excess_ci95": [
+     -0.0048,
+     0.1111
+    ]
+   },
+   "mi_gse60993": {
+    "published_mean_auc": 0.7698,
+    "matched_random_mean_auc": 0.659,
+    "excess": 0.1108,
+    "excess_ci95": [
+     0.0359,
+     0.1319
+    ]
+   },
+   "septic_shock_gse57065": {
+    "published_mean_auc": 0.7933,
+    "matched_random_mean_auc": 0.7368,
+    "excess": 0.0565,
+    "excess_ci95": [
+     0.0325,
+     0.0728
+    ],
+    "d": -0.0317,
+    "d_ci95": [
+     -0.06,
+     0.0254
+    ]
+   },
+   "stroke_gse16561": {
+    "published_mean_auc": 0.7283,
+    "matched_random_mean_auc": 0.6359,
+    "excess": 0.0924,
+    "excess_ci95": [
+     0.0521,
+     0.1153
+    ],
+    "d": 0.0042,
+    "d_ci95": [
+     -0.04,
+     0.0619
+    ]
+   }
+  },
+  "abstract_genes": {
+   "genes": 521,
+   "mi_gse48060": {
+    "published_mean_auc": 0.6337,
+    "matched_random_mean_auc": 0.5969,
+    "excess": 0.0368,
+    "excess_ci95": [
+     -0.0042,
+     0.0692
+    ]
+   },
+   "mi_gse60993": {
+    "published_mean_auc": 0.7182,
+    "matched_random_mean_auc": 0.6594,
+    "excess": 0.0588,
+    "excess_ci95": [
+     0.0153,
+     0.0787
+    ]
+   },
+   "septic_shock_gse57065": {
+    "published_mean_auc": 0.7779,
+    "matched_random_mean_auc": 0.7339,
+    "excess": 0.044,
+    "excess_ci95": [
+     0.0321,
+     0.0565
+    ],
+    "d": -0.0038,
+    "d_ci95": [
+     -0.0256,
+     0.0299
+    ]
+   },
+   "stroke_gse16561": {
+    "published_mean_auc": 0.6791,
+    "matched_random_mean_auc": 0.6316,
+    "excess": 0.0475,
+    "excess_ci95": [
+     0.0259,
+     0.0684
+    ],
+    "d": -0.0003,
+    "d_ci95": [
+     -0.0267,
+     0.0365
+    ]
+   }
+  },
+  "known_errors_removed": {
+   "genes": 686,
+   "mi_gse48060": {
+    "published_mean_auc": 0.6284,
+    "matched_random_mean_auc": 0.5961,
+    "excess": 0.0323,
+    "excess_ci95": [
+     -0.0044,
+     0.0619
+    ]
+   },
+   "mi_gse60993": {
+    "published_mean_auc": 0.7119,
+    "matched_random_mean_auc": 0.6585,
+    "excess": 0.0535,
+    "excess_ci95": [
+     0.016,
+     0.0739
+    ]
+   },
+   "septic_shock_gse57065": {
+    "published_mean_auc": 0.775,
+    "matched_random_mean_auc": 0.7317,
+    "excess": 0.0433,
+    "excess_ci95": [
+     0.0305,
+     0.0562
+    ],
+    "d": 0.0004,
+    "d_ci95": [
+     -0.0189,
+     0.0307
+    ]
+   },
+   "stroke_gse16561": {
+    "published_mean_auc": 0.6737,
+    "matched_random_mean_auc": 0.6299,
+    "excess": 0.0438,
+    "excess_ci95": [
+     0.0259,
+     0.0633
+    ],
+    "d": 0.0009,
+    "d_ci95": [
+     -0.0228,
+     0.0356
+    ]
+   }
+  },
+  "mean_percentile": {
+   "mi_gse48060": 0.622,
+   "mi_gse60993": 0.6392,
+   "septic_shock_gse57065": 0.625,
+   "stroke_gse16561": 0.6559,
+   "mi_pbmc_gse59867": 0.6353,
+   "mi_gse61144": 0.6593,
+   "mi_endothelial_gse66360": 0.7117
+  }
+ },
+ "external": {
+  "primary": {
+   "genes": 596,
+   "mi_gse123342": {
+    "published_mean_auc": 0.6356,
+    "matched_random_mean_auc": 0.5914,
+    "excess": 0.0442,
+    "excess_ci95": [
+     0.0322,
+     0.0654
+    ],
+    "p_random_sets": 9.999000099990002e-05,
+    "random_sets_range95": [
+     0.5806,
+     0.6024
+    ]
+   },
+   "sepsis_gse65682": {
+    "published_mean_auc": 0.7251,
+    "matched_random_mean_auc": 0.6612,
+    "excess": 0.0639,
+    "excess_ci95": [
+     0.0547,
+     0.0782
+    ],
+    "d": 0.0197,
+    "d_ci95": [
+     -0.0002,
+     0.0371
+    ],
+    "p_random_sets": 9.999000099990002e-05,
+    "random_sets_range95": [
+     0.6413,
+     0.6812
+    ]
+   },
+   "trauma_gse36809": {
+    "published_mean_auc": 0.7902,
+    "matched_random_mean_auc": 0.7096,
+    "excess": 0.0806,
+    "excess_ci95": [
+     0.0708,
+     0.1018
+    ],
+    "d": 0.0364,
+    "d_ci95": [
+     0.0205,
+     0.0577
+    ],
+    "p_random_sets": 9.999000099990002e-05,
+    "random_sets_range95": [
+     0.6875,
+     0.7305
+    ]
+   }
+  },
+  "leukocyte_adjusted": {
+   "genes": 583,
+   "mi_gse123342": {
+    "published_mean_auc": 0.5239,
+    "matched_random_mean_auc": 0.5059,
+    "excess": 0.018,
+    "excess_ci95": [
+     0.0008,
+     0.0413
+    ],
+    "p_random_sets": 0.0011998800119988001,
+    "random_sets_range95": [
+     0.4946,
+     0.5172
+    ]
+   },
+   "sepsis_gse65682": {
+    "published_mean_auc": 0.6483,
+    "matched_random_mean_auc": 0.5874,
+    "excess": 0.0609,
+    "excess_ci95": [
+     0.0528,
+     0.0756
+    ],
+    "d": 0.0429,
+    "d_ci95": [
+     0.02,
+     0.067
+    ],
+    "p_random_sets": 9.999000099990002e-05,
+    "random_sets_range95": [
+     0.5712,
+     0.6035
+    ]
+   },
+   "trauma_gse36809": {
+    "published_mean_auc": 0.6942,
+    "matched_random_mean_auc": 0.6197,
+    "excess": 0.0745,
+    "excess_ci95": [
+     0.0663,
+     0.0956
+    ],
+    "d": 0.0565,
+    "d_ci95": [
+     0.037,
+     0.0845
+    ],
+    "p_random_sets": 9.999000099990002e-05,
+    "random_sets_range95": [
+     0.5992,
+     0.6407
+    ]
+   }
+  },
+  "without_leukocyte_markers": {
+   "genes": 583,
+   "mi_gse123342": {
+    "published_mean_auc": 0.634,
+    "matched_random_mean_auc": 0.5908,
+    "excess": 0.0432,
+    "excess_ci95": [
+     0.0315,
+     0.064
+    ]
+   },
+   "sepsis_gse65682": {
+    "published_mean_auc": 0.726,
+    "matched_random_mean_auc": 0.6598,
+    "excess": 0.0662,
+    "excess_ci95": [
+     0.0572,
+     0.0812
+    ],
+    "d": 0.023,
+    "d_ci95": [
+     0.004,
+     0.0414
+    ]
+   },
+   "trauma_gse36809": {
+    "published_mean_auc": 0.7876,
+    "matched_random_mean_auc": 0.7089,
+    "excess": 0.0787,
+    "excess_ci95": [
+     0.0688,
+     0.1
+    ],
+    "d": 0.0355,
+    "d_ci95": [
+     0.0197,
+     0.0559
+    ]
+   }
+  },
+  "at_least_2_articles": {
+   "genes": 180,
+   "mi_gse123342": {
+    "published_mean_auc": 0.679,
+    "matched_random_mean_auc": 0.609,
+    "excess": 0.07,
+    "excess_ci95": [
+     0.0486,
+     0.0908
+    ]
+   },
+   "sepsis_gse65682": {
+    "published_mean_auc": 0.7588,
+    "matched_random_mean_auc": 0.6791,
+    "excess": 0.0798,
+    "excess_ci95": [
+     0.0695,
+     0.0935
+    ],
+    "d": 0.0098,
+    "d_ci95": [
+     -0.0139,
+     0.036
+    ]
+   },
+   "trauma_gse36809": {
+    "published_mean_auc": 0.8546,
+    "matched_random_mean_auc": 0.7377,
+    "excess": 0.1169,
+    "excess_ci95": [
+     0.1071,
+     0.1304
+    ],
+    "d": 0.0469,
+    "d_ci95": [
+     0.0252,
+     0.0705
+    ]
+   }
+  },
+  "at_least_3_articles": {
+   "genes": 99,
+   "mi_gse123342": {
+    "published_mean_auc": 0.6933,
+    "matched_random_mean_auc": 0.6123,
+    "excess": 0.0811,
+    "excess_ci95": [
+     0.0591,
+     0.1009
+    ]
+   },
+   "sepsis_gse65682": {
+    "published_mean_auc": 0.7678,
+    "matched_random_mean_auc": 0.6793,
+    "excess": 0.0885,
+    "excess_ci95": [
+     0.0784,
+     0.0979
+    ],
+    "d": 0.0075,
+    "d_ci95": [
+     -0.0155,
+     0.0313
+    ]
+   },
+   "trauma_gse36809": {
+    "published_mean_auc": 0.8678,
+    "matched_random_mean_auc": 0.7414,
+    "excess": 0.1264,
+    "excess_ci95": [
+     0.1168,
+     0.1384
+    ],
+    "d": 0.0453,
+    "d_ci95": [
+     0.0231,
+     0.0716
+    ]
+   }
+  },
+  "abstract_genes": {
+   "genes": 454,
+   "mi_gse123342": {
+    "published_mean_auc": 0.6423,
+    "matched_random_mean_auc": 0.595,
+    "excess": 0.0473,
+    "excess_ci95": [
+     0.0351,
+     0.0696
+    ]
+   },
+   "sepsis_gse65682": {
+    "published_mean_auc": 0.7216,
+    "matched_random_mean_auc": 0.6649,
+    "excess": 0.0567,
+    "excess_ci95": [
+     0.0452,
+     0.0734
+    ],
+    "d": 0.0094,
+    "d_ci95": [
+     -0.0143,
+     0.0281
+    ]
+   },
+   "trauma_gse36809": {
+    "published_mean_auc": 0.7929,
+    "matched_random_mean_auc": 0.7161,
+    "excess": 0.0768,
+    "excess_ci95": [
+     0.0674,
+     0.0986
+    ],
+    "d": 0.0295,
+    "d_ci95": [
+     0.0093,
+     0.0524
+    ]
+   }
+  },
+  "known_errors_removed": {
+   "genes": 587,
+   "mi_gse123342": {
+    "published_mean_auc": 0.6376,
+    "matched_random_mean_auc": 0.5914,
+    "excess": 0.0462,
+    "excess_ci95": [
+     0.0333,
+     0.0664
+    ]
+   },
+   "sepsis_gse65682": {
+    "published_mean_auc": 0.7262,
+    "matched_random_mean_auc": 0.6615,
+    "excess": 0.0648,
+    "excess_ci95": [
+     0.0559,
+     0.0803
+    ],
+    "d": 0.0186,
+    "d_ci95": [
+     -0.0008,
+     0.0385
+    ]
+   },
+   "trauma_gse36809": {
+    "published_mean_auc": 0.7908,
+    "matched_random_mean_auc": 0.7099,
+    "excess": 0.0809,
+    "excess_ci95": [
+     0.0738,
+     0.1029
+    ],
+    "d": 0.0347,
+    "d_ci95": [
+     0.0187,
+     0.0572
+    ]
+   }
+  },
+  "without_articles_using_gse123342": {
+   "genes": 555,
+   "mi_gse123342": {
+    "published_mean_auc": 0.6338,
+    "matched_random_mean_auc": 0.5929,
+    "excess": 0.0408,
+    "excess_ci95": [
+     0.0285,
+     0.0601
+    ]
+   },
+   "sepsis_gse65682": {
+    "published_mean_auc": 0.7219,
+    "matched_random_mean_auc": 0.6621,
+    "excess": 0.0598,
+    "excess_ci95": [
+     0.0503,
+     0.0746
+    ],
+    "d": 0.019,
+    "d_ci95": [
+     -0.0008,
+     0.0365
+    ]
+   },
+   "trauma_gse36809": {
+    "published_mean_auc": 0.786,
+    "matched_random_mean_auc": 0.7112,
+    "excess": 0.0748,
+    "excess_ci95": [
+     0.0669,
+     0.098
+    ],
+    "d": 0.034,
+    "d_ci95": [
+     0.0178,
+     0.0566
+    ]
+   }
+  },
+  "folded_auc": {
+   "genes": 596,
+   "mi_gse123342": {
+    "published_mean_auc": 0.6673,
+    "matched_random_mean_auc": 0.6375,
+    "excess": 0.0298,
+    "excess_ci95": [
+     0.0152,
+     0.0422
+    ]
+   },
+   "sepsis_gse65682": {
+    "published_mean_auc": 0.7905,
+    "matched_random_mean_auc": 0.7599,
+    "excess": 0.0306,
+    "excess_ci95": [
+     0.0231,
+     0.0408
+    ],
+    "d": 0.0008,
+    "d_ci95": [
+     -0.0124,
+     0.0193
+    ]
+   },
+   "trauma_gse36809": {
+    "published_mean_auc": 0.8543,
+    "matched_random_mean_auc": 0.8123,
+    "excess": 0.042,
+    "excess_ci95": [
+     0.0357,
+     0.0543
+    ],
+    "d": 0.0122,
+    "d_ci95": [
+     0.0005,
+     0.0328
+    ]
+   }
+  },
+  "mi_vs_one_year": {
+   "genes": 596,
+   "mi_vs_one_year_gse123342": {
+    "published_mean_auc": 0.6497,
+    "matched_random_mean_auc": 0.6113,
+    "excess": 0.0384,
+    "excess_ci95": [
+     0.0272,
+     0.0579
+    ]
+   },
+   "sepsis_gse65682": {
+    "published_mean_auc": 0.7251,
+    "matched_random_mean_auc": 0.6612,
+    "excess": 0.0639,
+    "excess_ci95": [
+     0.0547,
+     0.0782
+    ],
+    "d": 0.0255,
+    "d_ci95": [
+     0.0061,
+     0.0428
+    ]
+   },
+   "trauma_gse36809": {
+    "published_mean_auc": 0.7902,
+    "matched_random_mean_auc": 0.7096,
+    "excess": 0.0806,
+    "excess_ci95": [
+     0.0708,
+     0.1018
+    ],
+    "d": 0.0422,
+    "d_ci95": [
+     0.0263,
+     0.0638
+    ]
+   }
+  },
+  "sepsis_pneumonia": {
+   "genes": 596,
+   "mi_gse123342": {
+    "published_mean_auc": 0.6356,
+    "matched_random_mean_auc": 0.5914,
+    "excess": 0.0442,
+    "excess_ci95": [
+     0.0322,
+     0.0654
+    ]
+   },
+   "sepsis_pneumonia_gse65682": {
+    "published_mean_auc": 0.7209,
+    "matched_random_mean_auc": 0.6578,
+    "excess": 0.0631,
+    "excess_ci95": [
+     0.0516,
+     0.0795
+    ],
+    "d": 0.0189,
+    "d_ci95": [
+     -0.0022,
+     0.0379
+    ]
+   }
+  },
+  "trauma_24_to_96h": {
+   "genes": 596,
+   "mi_gse123342": {
+    "published_mean_auc": 0.6356,
+    "matched_random_mean_auc": 0.5914,
+    "excess": 0.0442,
+    "excess_ci95": [
+     0.0322,
+     0.0654
+    ]
+   },
+   "trauma_24_to_96h_gse36809": {
+    "published_mean_auc": 0.7705,
+    "matched_random_mean_auc": 0.7045,
+    "excess": 0.066,
+    "excess_ci95": [
+     0.0565,
+     0.0858
+    ],
+    "d": 0.0218,
+    "d_ci95": [
+     0.0026,
+     0.0426
+    ]
+   }
+  },
+  "mean_percentile": {
+   "mi_gse123342": 0.6367,
+   "sepsis_gse65682": 0.6056,
+   "trauma_gse36809": 0.6302,
+   "mi_vs_one_year_gse123342": 0.6178,
+   "sepsis_pneumonia_gse65682": 0.6037,
+   "trauma_24_to_96h_gse36809": 0.6155
+  }
+ },
+ "mi_specific_candidates": {
+  "published": [
+   "MMP25"
+  ],
+  "published_tested": 699,
+  "unpublished": 10,
+  "unpublished_tested": 15095
+ },
+ "mmp25_external": {
+  "mi": 0.7503,
+  "mi_ci95": [
+   0.62,
+   0.8725
+  ],
+  "sepsis": 0.8285,
+  "trauma": 0.9842
+ },
+ "panels": {
+  "articles": 190,
+  "sepsis": {
+   "share_above_mi": 0.8316,
+   "random_share_above_mi": 0.7947,
+   "random_range95": [
+    0.7236,
+    0.8368
+   ]
+  },
+  "trauma": {
+   "share_above_mi": 0.9684,
+   "random_share_above_mi": 0.8947,
+   "random_range95": [
+    0.8526,
+    0.9316
+   ]
+  },
+  "median_auc": {
+   "mi": 0.7751,
+   "sepsis": 0.9248,
+   "trauma": 0.9919
+  }
+ },
+ "scores": {
+  "all_published_genes_mi": 0.7863,
+  "neutrophil_minus_lymphocyte_mi": 0.7334
+ },
+ "flow": {
+  "found": 430,
+  "included": 267,
+  "full_text": 243,
+  "pairs": 1352,
+  "unique_genes": 739
+ }
+}

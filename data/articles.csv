@@ -1,0 +1,268 @@
+pmid,year,doi,title
+25984239,2015,10.1186/s13073-015-0149-z,Gene expression profiling reveals potential prognostic biomarkers associated with the progression of heart failure.
+27367417,2016,10.1371/journal.pone.0158638,Studying Dynamic Features in Myocardial Infarction Progression by Integrating miRNA-Transcription Factor Co-Regulatory Networks and Time-Series RNA Expression Data from Peripheral Blood Mononuclear Cells.
+28018242,2016,10.3389/fphys.2016.00615,Network Analysis-Based Approach for Exploring the Potential Diagnostic Biomarkers of Acute Myocardial Infarction.
+29381915,2017,10.1097/md.0000000000008375,Biomarkers identification for acute myocardial infarction detection via weighted gene co-expression network analysis.
+28947747,2017,10.1038/s41598-017-12166-0,A Whole Blood Molecular Signature for Acute Myocardial Infarction.
+28636181,2018,10.1002/jcb.26226,Identification of Biomarkers for Early Diagnosis of Acute Myocardial Infarction.
+29138828,2018,10.3892/mmr.2017.8044,Identification of risk genes associated with myocardial infarction based on the recursive feature elimination algorithm and support vector machine classifier.
+29845217,2018,10.3892/mmr.2018.9077,Genes associated with inflammation and the cell cycle may serve as biomarkers for the diagnosis and prognosis of acute myocardial infarction in a Chinese population.
+29928570,2018,10.1002/2211-5463.12423,Bioinformatic screening for key miRNAs and genes associated with myocardial infarction.
+30683112,2019,10.1186/s12938-019-0625-6,Potential biomarkers of acute myocardial infarction based on weighted gene co-expression network analysis.
+31850068,2019,10.3389/fgene.2019.01214,Weighted Gene Co-Expression Network Analysis Identifies Critical Genes in the Development of Heart Failure After Acute Myocardial Infarction.
+31269974,2019,10.1186/s40001-019-0381-x,Identification of key genes involved in myocardial infarction.
+31245869,2019,10.1002/jcb.29128,"NCF2, MYO1F, S1PR4, and FCN1 as potential noninvasive diagnostic biomarkers in patients with obstructive coronary artery: A weighted gene co-expression network analysis."
+31756302,2019,10.1161/circgen.119.002656,Peripheral Blood RNA Levels of QSOX1 and PLBD1 Are New Independent Predictors of Left Ventricular Dysfunction After Acute Myocardial Infarction.
+33195475,2020,10.3389/fcvm.2020.586871,Predicting Diagnostic Gene Biomarkers Associated With Immune Infiltration in Patients With Acute Myocardial Infarction.
+32870172,2020,10.14744/anatoljcardiol.2020.56346,Dysregulated circulating SOCS3 and haptoglobin expression associated with stable coronary artery disease and acute coronary syndrome: An integrated study based on bioinformatics analysis and case-control validation.
+33000230,2020,10.3892/mmr.2020.11517,Uncovering potential differentially expressed miRNAs and targeted mRNAs in myocardial infarction based on integrating analysis.
+33224271,2020,10.1155/2020/8535314,Identification of Genetic Biomarkers for Diagnosis of Myocardial Infarction Compared with Angina Patients.
+32517814,2020,10.1186/s12967-020-02400-1,Collapsing the list of myocardial infarction-related differentially expressed genes into a diagnostic signature.
+33354250,2020,10.1155/2020/8880004,Identification of Featured Metabolism-Related Genes in Patients with Acute Myocardial Infarction.
+33083450,2020,10.1155/2020/1470867,Identification of Key Genes Involved in Acute Myocardial Infarction by Comparative Transcriptome Analysis.
+32581823,2020,10.3389/fphys.2020.00483,Identification of Post-myocardial Infarction Blood Expression Signatures Using Multiple Feature Selection Strategies.
+31502863,2020,10.1089/cmb.2019.0180,Screening for the Biomarkers Associated with Myocardial Infarction by Bioinformatics Analysis.
+33224526,2020,10.1155/2020/3162581,Bioinformatics Analysis Reveals Diagnostic Markers and Vital Pathways Involved in Acute Coronary Syndrome.
+31733574,2020,10.1016/j.biopha.2019.109590,Clinical value of ARG1 in acute myocardial infarction patients: Bioinformatics-based approach.
+34957234,2021,10.3389/fcvm.2021.736497,Integrated Gene Expression Profiling Analysis Reveals Potential Molecular Mechanisms and Candidate Biomarkers for Early Risk Stratification and Prediction of STEMI and Post-STEMI Heart Failure Patients.
+34777632,2021,10.1155/2021/2227067,Identification of Biomarkers Related to Immune Cell Infiltration with Gene Coexpression Network in Myocardial Infarction.
+34490057,2021,10.1155/2021/5553811,Identification of Potential Biomarkers Associated with Acute Myocardial Infarction by Weighted Gene Coexpression Network Analysis.
+34568444,2021,10.3389/fcvm.2021.694238,AKR1C3 and Its Transcription Factor HOXB4 Are Promising Diagnostic Biomarkers for Acute Myocardial Infarction.
+34744446,2021,10.2147/jir.s316414,Crosstalk between Circulatory Microenvironment and Vascular Endothelial Cells in Acute Myocardial Infarction.
+34221733,2021,10.7717/peerj.11655,Accuracy of triggering receptor expressed on myeloid cells 1 in diagnosis and prognosis of acute myocardial infarction: a prospective cohort study.
+34308657,2021,10.1177/15353702211033247,Comprehensive analysis of dysregulated genes associated with atherosclerotic plaque destabilization.
+33668039,2021,10.18632/aging.202713,LncRNA-mRNA co-expression analysis discovered the diagnostic and prognostic biomarkers and potential therapeutic agents for myocardial infarction.
+34179317,2021,10.1016/j.gendis.2020.01.007,The transcriptome of circulating cells indicates potential biomarkers and therapeutic targets in the course of hypertension-related myocardial infarction.
+33847684,2021,10.1097/md.0000000000025553,Identification and analysis of key genes associated with acute myocardial infarction by integrated bioinformatics methods.
+34115526,2021,10.1089/dna.2020.6447,FCER1G and PTGS2 Serve as Potential Diagnostic Biomarkers of Acute Myocardial Infarction Based on Integrated Bioinformatics Analyses.
+34095251,2021,10.3389/fcvm.2021.661709,Regulatory T Cell-Related Gene Biomarkers in the Deterioration of Atherosclerosis.
+33518662,2021,10.1536/ihj.20-439,Identification of SLED1 as a Potential Predictive Biomarker and Therapeutic Target of Post-Infarct Heart Failure by Bioinformatics Analyses.
+34568491,2021,10.1155/2021/5584681,Biodata Mining of Differentially Expressed Genes between Acute Myocardial Infarction and Unstable Angina Based on Integrated Bioinformatics.
+34857679,2021,10.7555/jbr.35.20210088,Construction of miRNA-mRNA network reveals crucial miRNAs and genes in acute myocardial infarction.
+34271875,2021,10.1186/s12872-021-01997-5,"KLRD1, FOSL2 and LILRB3 as potential biomarkers for plaques progression in acute myocardial infarction and stable coronary artery disease."
+34786024,2021,10.1155/2021/2923441,MicroRNA-146a Serves as a Biomarker for Adverse Prognosis of ST-Segment Elevation Myocardial Infarction.
+33563285,2021,10.1186/s12920-021-00890-6,Identification of monocyte-associated genes as predictive biomarkers of heart failure after acute myocardial infarction.
+34336943,2021,10.3389/fcvm.2021.664044,Uncovering Potential lncRNAs and mRNAs in the Progression From Acute Myocardial Infarction to Myocardial Fibrosis to Heart Failure.
+34857156,2021,10.1016/j.repce.2021.11.002,Peripheral neutrophils and naive CD4 T cells predict the development of heart failure following acute myocardial infarction: A bioinformatic study.
+34753383,2021,10.1080/21655979.2021.2003932,Identification of key molecular markers of acute coronary syndrome using peripheral blood transcriptome sequencing analysis and mRNA-lncRNA co-expression network construction.
+34413670,2021,10.2147/ijgm.s325980,Bioinformatic Analysis for Potential Biomarkers and Therapeutic Targets of T2DM-related MI.
+34938340,2021,10.1155/2021/2903543,Predictive Biomarkers for Postmyocardial Infarction Heart Failure Using Machine Learning: A Secondary Analysis of a Cohort Study.
+36407421,2022,10.3389/fcvm.2022.993592,Expression pattern and diagnostic value of ferroptosis-related genes in acute myocardial infarction.
+35463752,2022,10.3389/fcvm.2022.831605,Integrated Bioinformatics-Based Analysis of Hub Genes and the Mechanism of Immune Infiltration Associated With Acute Myocardial Infarction.
+36440001,2022,10.3389/fcvm.2022.974353,Identification and exploration of novel M2 macrophage-related biomarkers in the development of acute myocardial infarction.
+35958412,2022,10.3389/fcvm.2022.939972,"Identification of hub biomarkers of myocardial infarction by single-cell sequencing, bioinformatics, and machine learning."
+35692951,2022,10.2147/jir.s360498,Identification of Immune-Related Genes in Patients with Acute Myocardial Infarction Using Machine Learning Methods.
+35369343,2022,10.3389/fcvm.2022.843426,Identification of Potential Diagnostic Biomarkers From Circulating Cells During the Course of Sleep Deprivation-Related Myocardial Infarction Based on Bioinformatics Analyses.
+35163208,2022,10.3390/ijms23031281,"Identification of a Novel Theranostic Signature of Metabolic and Immune-Inflammatory Dysregulation in Myocardial Infarction, and the Potential Therapeutic Properties of Ovatodiolide, a Diterpenoid Derivative."
+35224064,2022,10.3389/fcvm.2022.836067,"Predicting Diagnostic Gene Biomarkers Associated With Immune Checkpoints, N6-Methyladenosine, and Ferroptosis in Patients With Acute Myocardial Infarction."
+35840880,2022,10.1186/s12872-022-02754-y,Clinical assessment and molecular mechanism of the upregulation of Toll-like receptor 2 (TLR2) in myocardial infarction.
+36582740,2022,10.3389/fcvm.2022.1057985,Identification and validation of senescence-related genes in circulating endothelial cells of patients with acute myocardial infarction.
+35475279,2022,10.1155/2022/7343412,Integrated Multichip Analysis and WGCNA Identify Potential Diagnostic Markers in the Pathogenesis of ST-Elevation Myocardial Infarction.
+36238493,2022,10.1155/2022/3851551,Integrated Analysis and Validation of Autophagy-Related Genes and Immune Infiltration in Acute Myocardial Infarction.
+36618351,2022,10.3389/fimmu.2022.1061800,NR4A2 may be a potential diagnostic biomarker for myocardial infarction: A comprehensive bioinformatics analysis and experimental validation.
+36620624,2022,10.3389/fcvm.2022.1053697,5mC modification patterns provide novel direction for early acute myocardial infarction detection and personalized therapy.
+36330096,2022,10.3389/fphar.2022.1040845,Iron metabolism-related genes reveal predictive value of acute coronary syndrome.
+36440046,2022,10.3389/fcvm.2022.1016081,Identification of GLS as a cuproptosis-related diagnosis gene in acute myocardial infarction.
+35675985,2022,10.1266/ggs.21-00073,S100A9 and SOCS3 as diagnostic biomarkers of acute myocardial infarction and their association with immune infiltration.
+35498008,2022,10.3389/fcvm.2022.863248,Systematic Bioinformatics Analysis Based on Public and Second-Generation Sequencing Transcriptome Data: A Study on the Diagnostic Value and Potential Mechanisms of Immune-Related Genes in Acute Myocardial Infarction.
+36304554,2022,10.3389/fcvm.2022.993142,Identification of energy metabolism-related biomarkers for risk prediction of heart failure patients using random forest algorithm.
+36684609,2022,10.3389/fcvm.2022.1059543,Machine learning-based integration develops biomarkers initial the crosstalk between inflammation and immune in acute myocardial infarction patients.
+35231061,2022,10.1371/journal.pone.0264362,Integrated RNA gene expression analysis identified potential immune-related biomarkers and RNA regulatory pathways of acute myocardial infarction.
+36034287,2022,10.3389/fneur.2022.894289,Bioinformatics analysis to identify potential biomarkers and therapeutic targets for ST-segment-elevation myocardial infarction-related ischemic stroke.
+36561967,2022,10.3892/etm.2022.11684,Bioinformatics analysis identifies ferroptosis‑related genes in the regulatory mechanism of myocardial infarction.
+35592331,2022,10.3389/fimmu.2022.878876,PRKAR1A and SDCBP Serve as Potential Predictors of Heart Failure Following Acute Myocardial Infarction.
+36182975,2022,10.1038/s41435-022-00183-7,Identification of an 11 immune-related gene signature as the novel biomarker for acute myocardial infarction diagnosis.
+35419117,2022,10.1155/2022/5967131,Construction of a Joint Prediction Model for the Occurrence of Ischemic Stroke and Acute Myocardial Infarction Based on Bioinformatic Analysis.
+35872921,2022,10.3389/fcvm.2022.850991,Comprehensive Analysis of circRNA-miRNA-mRNA Regulatory Network and Novel Potential Biomarkers in Acute Myocardial Infarction.
+35145551,2022,10.3389/fgene.2022.813438,Machine Learning Revealed Ferroptosis Features and a Novel Ferroptosis-Based Classification for Diagnosis in Acute Myocardial Infarction.
+35069843,2022,10.3892/etm.2021.11085,Potential biomarkers of acute myocardial infarction based on co-expression network analysis.
+36061306,2022,10.1155/2022/5173761,Comprehensive Analysis of N6-Methyladenosine RNA Methylation Regulators in the Diagnosis and Subtype Classification of Acute Myocardial Infarction.
+36339005,2022,10.3389/fgene.2022.1030510,Predicting protective gene biomarker of acute coronary syndrome by the circRNA-associated competitive endogenous RNA regulatory network.
+35864510,2022,10.1186/s12967-022-03517-1,Identifying patterns of immune related cells and genes in the peripheral blood of acute myocardial infarction patients using a small cohort.
+35693610,2022,10.21037/jtd-22-569,"Diagnosis, clustering, and immune cell infiltration analysis of m6A-related genes in patients with acute myocardial infarction-a bioinformatics analysis."
+35050240,2022,10.3390/jcdd9010030,The Identification and Validation of Hub Genes Associated with Acute Myocardial Infarction Using Weighted Gene Co-Expression Network Analysis.
+36459558,2022,10.1126/sciadv.abq0898,Angiogenic adipokine C1q-TNF-related protein 9 ameliorates myocardial infarction via histone deacetylase 7-mediated MEF2 activation.
+35813727,2022,10.21037/jtd-22-481,A Nomogram model for predicting the occurrence of no-reflow phenomenon after percutaneous coronary intervention using the lncRNA TUG1/miR-30e/NPPB biomarkers.
+37391746,2023,10.1186/s12920-023-01579-8,Exploring an immune cells-related molecule in STEMI by bioinformatics analysis.
+37891664,2023,10.1186/s12967-023-04573-x,Integration of machine learning to identify diagnostic genes in leukocytes for acute myocardial infarction patients.
+37730550,2023,10.1186/s12872-023-03481-8,MiR-206 may regulate mitochondrial ROS contribute to the progression of Myocardial infarction via TREM1.
+37334672,2023,10.1042/bsr20222552,Identification of biomarkers and immune infiltration in acute myocardial infarction and heart failure by integrated analysis.
+37304955,2023,10.3389/fcvm.2023.1166324,Identification of mitophagy-related genes with potential clinical utility in myocardial infarction at transcriptional level.
+37287974,2023,10.3389/fimmu.2023.1163350,Risk prediction model construction for post myocardial infarction heart failure by blood immune B cells.
+37422588,2023,10.1038/s41435-023-00209-8,Potential diagnostic biomarkers: 6 cuproptosis- and ferroptosis-related genes linking immune infiltration in acute myocardial infarction.
+36600215,2023,10.1186/s12872-022-02999-7,Uncovering potential diagnostic biomarkers of acute myocardial infarction based on machine learning and analyzing its relationship with immune cells.
+38065877,2023,10.1097/md.0000000000036515,Identification and subtype analysis of biomarkers associated with the solute carrier family in acute myocardial infarction.
+37576155,2023,10.2147/jir.s421196,Identification of Immuno-Inflammation-Related Biomarkers for Acute Myocardial Infarction Based on Bioinformatics.
+37275329,2023,10.2147/ijgm.s407759,Development and Validation of a Diagnostic Model Based on Hypoxia-Related Genes in Myocardial Infarction.
+37246754,2023,10.1080/0886022x.2023.2216307,Neutrophil extracellular trap is an important connection between hemodialysis and acute myocardial infarction.
+37520666,2023,10.2147/jir.s404066,Screening of Potential Circulating Diagnostic Biomarkers and Molecular Mechanisms of Systemic Lupus Erythematosus-Related Myocardial Infarction by Integrative Analysis.
+37662030,2023,10.3389/fneur.2023.1207795,Identification of immune-related biomarkers co-occurring in acute ischemic stroke and acute myocardial infarction.
+37908757,2023,10.2147/ijgm.s428709,Identification of Oxidative Stress-Related Biomarkers in Acute Myocardial Infarction.
+37465452,2023,10.3389/fcvm.2023.1068782,Hypoxia-associated genes predicting future risk of myocardial infarction: a GEO database-based study.
+36915729,2023,,A bioinformatics approach to identifying the biomarkers and pathogenesis of major depressive disorder combined with acute myocardial infarction.
+37469874,2023,10.3389/fphar.2023.1211332,"Identification of the biological processes, immune cell landscape, and hub genes shared by acute anaphylaxis and ST-segment elevation myocardial infarction."
+36978012,2023,10.1186/s12872-023-03196-w,Identification through machine learning of potential immune- related gene biomarkers associated with immune cell infiltration in myocardial infarction.
+37065165,2023,10.3389/fmicb.2023.1153106,Machine learning approach combined with causal relationship inferring unlocks the shared pathomechanism between COVID-19 and acute myocardial infarction.
+37056578,2023,10.2144/fsoa-2023-0008,Identification of shared fatty acid metabolism related signatures in dilated cardiomyopathy and myocardial infarction.
+37781709,2023,10.3389/fphar.2023.1249145,Identification of prognostic and diagnostic signatures for cancer and acute myocardial infarction: multi-omics approaches for deciphering heterogeneity to enhance patient management.
+38152337,2023,10.1515/med-2023-0878,Identification of diagnostic immune-related gene biomarkers for predicting heart failure after acute myocardial infarction.
+37935719,2023,10.1038/s41598-023-45896-5,Bioinformatics analyses of potentially common pathogenic networks for primary Sjögren's syndrome complicated with acute myocardial infarction.
+38022594,2023,10.3389/fimmu.2023.1286087,"Genetic and immunological insights into COVID-19 with acute myocardial infarction: integrated analysis of mendelian randomization, transcriptomics, and clinical samples."
+36863716,2023,10.18632/aging.204542,"ACSL1, CH25H, GPCPD1, and PLA2G12A as the potential lipid-related diagnostic biomarkers of acute myocardial infarction."
+36688193,2023,10.30476/ijms.2022.92656.2395,Identification of Key Genes and Biological Pathways Related to Myocardial Infarction through Integrated Bioinformatics Analysis.
+37840493,2023,10.3233/jad-230559,Exploring Shared Biomarkers of Myocardial Infarction and Alzheimer's Disease via Single-Cell/Nucleus Sequencing and Bioinformatics Analysis.
+37057098,2023,10.3389/fcvm.2023.951242,Comprehensive analysis of atherosclerotic plaques reveals crucial genes and molecular mechanisms associated with plaque progression and rupture.
+38890389,2024,10.1038/s41598-024-65022-3,Expression characteristics of lipid metabolism-related genes and correlative immune infiltration landscape in acute myocardial infarction.
+39261934,2024,10.1186/s13019-024-03038-6,Identification of potential therapeutic targets from bioinformatics analysis of necroptosis and immune infiltration in acute myocardial infarction.
+38787365,2024,10.18632/aging.205860,Identification and validation of lipid metabolism-related key genes as novel biomarkers in acute myocardial infarction and pan-cancer analysis.
+39062199,2024,10.3390/biomedicines12071626,Unveiling the Potential of Migrasomes: A Machine-Learning-Driven Signature for Diagnosing Acute Myocardial Infarction.
+39070220,2024,10.2147/ijgm.s465411,Identification and Validation of Diagnostic Model Based on Angiogenesis- and Epithelial Mesenchymal Transition-Related Genes in Myocardial Infarction.
+38426147,2024,10.7717/peerj.17044,Novel diagnostic biomarkers related to necroptosis and immune infiltration landscape in acute myocardial infarction.
+38323113,2024,10.2147/jir.s444975,Identification and Validation of Hub Genes Related to Neutrophil Extracellular Traps-Mediated Cell Damage During Myocardial Infarction.
+39538299,2024,10.1186/s40246-024-00693-7,Identification and characterization of novel ferroptosis-related genes in acute myocardial infarction.
+39666769,2024,10.1371/journal.pone.0314935,Disulfidptosis-related gene in acute myocardial infarction and immune microenvironment analysis: A bioinformatics analysis and validation.
+38813183,2024,10.1016/j.heliyon.2024.e31247,An integrated signature of clinical metrics and immune-related genes as a prognostic indicator for ST-segment elevation myocardial infarction patient survival.
+39379556,2024,10.1038/s41435-024-00298-z,A potential coagulation-related diagnostic model associated with immune infiltration for acute myocardial infarction.
+39205966,2024,10.14740/cr1652,FASLG as a Key Member of Necroptosis Participats in Acute Myocardial Infarction by Regulating Immune Infiltration.
+38451044,2024,10.1111/jcmm.18175,Identification of key biomarkers for predicting CAD progression in inflammatory bowel disease via machine-learning and bioinformatics strategies.
+37715537,2024,10.17305/bb.2023.9629,A novel machine learning-derived four-gene signature predicts STEMI and post-STEMI heart failure.
+39086489,2024,10.3389/fimmu.2024.1398990,Systems biology-based analysis exploring shared biomarkers and pathogenesis of myocardial infarction combined with osteoarthritis.
+38518057,2024,10.1097/md.0000000000037363,A machine learning-based diagnostic model for myocardial infarction patients: Analysis of neutrophil extracellular traps-related genes and eQTL Mendelian randomization.
+38341440,2024,10.1038/s41598-024-54086-w,Differential gene expression patterns in ST-elevation Myocardial Infarction and Non-ST-elevation Myocardial Infarction.
+38402377,2024,10.1186/s12872-023-03622-z,Integrated analysis and validation of ferroptosis-related genes and immune infiltration in acute myocardial infarction.
+38713173,2024,10.18632/aging.205199,Comprehensive bioinformatics analytics and in vivo validation reveal SLC31A1 as an emerging diagnostic biomarker for acute myocardial infarction.
+38533976,2024,10.1161/jaha.123.033893,Shared Genetic Features of Psoriasis and Myocardial Infarction: Insights From a Weighted Gene Coexpression Network Analysis.
+38597542,2024,10.36660/abc.20230462,Identification of Potential Crucial Biomarkers in STEMI Through Integrated Bioinformatic Analysis.
+38571952,2024,10.3389/fimmu.2024.1308978,Characterization of the m6A regulators' landscape highlights the clinical significance of acute myocardial infarction.
+38783198,2024,10.1186/s12872-024-03907-x,Exploring T-cell exhaustion features in Acute myocardial infarction for a Novel Diagnostic model and new therapeutic targets by bio-informatics and machine learning.
+38885062,2024,10.18632/aging.205936,Application of angiogenesis-related genes associated with immune infiltration in the molecular typing and diagnosis of acute myocardial infarction.
+38839020,2024,10.1016/j.trim.2024.102070,Thrombomodulin as a potential diagnostic marker of acute myocardial infarction and correlation with immune infiltration: Comprehensive analysis based on multiple machine learning.
+39014096,2024,10.1038/s41598-024-67350-w,Unraveling shared molecular signatures and potential therapeutic targets linking psoriasis and acute myocardial infarction.
+39234566,2024,10.3389/fmolb.2024.1448705,Comprehensive analysis of hypoxia-related genes in diagnosis and immune infiltration in acute myocardial infarction: based on bulk and single-cell RNA sequencing data.
+38842240,2024,10.23736/s2724-5683.23.06493-1,Bioinformatics analysis of the role of cuproptosis gene in acute myocardial infarction.
+39024234,2024,10.1371/journal.pone.0305532,Identification of key genes associated with acute myocardial infarction using WGCNA and two-sample mendelian randomization study.
+38455553,2024,10.1016/j.heliyon.2024.e27165,Combining WGCNA and machine learning to identify mechanisms and biomarkers of ischemic heart failure development after acute myocardial infarction.
+39726946,2024,10.3389/fcvm.2024.1429387,Identification of transcription factor-lipid droplet-related gene biomarkers for the prognosis of post-acute myocardial infarction-induced heart failure.
+38526027,2024,10.1111/jcmm.18264,Identification of important genes related to anoikis in acute myocardial infarction.
+39045234,2024,10.1016/j.ahjo.2024.100417,Exploring the underlying molecular mechanisms of acute myocardial infarction after SARS-CoV-2 infection.
+38457553,2024,10.1097/md.0000000000037413,Construction of LncRNA-mediated CeRNA network for investigating the immune pathogenesis of myocardial infarction.
+39552895,2024,10.21037/jtd-24-622,Integrated bioinformatics and machine learning algorithms reveal the unfolded protein response pathways and immune infiltration in acute myocardial infarction.
+38987688,2024,10.1186/s12872-024-03989-7,Identification of hub glycolysis-related genes in acute myocardial infarction and their correlation with immune infiltration using bioinformatics analysis.
+38390737,2024,10.1161/circulationaha.123.065506,Targeting NPM1 Epigenetically Promotes Postinfarction Cardiac Repair by Reprogramming Reparative Macrophage Metabolism.
+41461688,2025,10.1038/s41598-025-28461-0,Deciphering the clinical implication of an obesity-related gene signature as the novel biomarker for acute myocardial infarction diagnosis.
+40630623,2025,10.3389/fmolb.2025.1607096,Identification of hub genes in myocardial infarction by bioinformatics and machine learning: insights into inflammation and immune regulation.
+41204556,2025,10.1097/md.0000000000045611,Identification of mitochondria-related hub genes and immune associations in acute myocardial infarction: A bioinformatic analysis.
+41068967,2025,10.1186/s40001-025-03216-9,Identification and validation of feature genes of acute myocardial infarction based on ferroptosis-related genes.
+41158309,2025,10.3389/fcell.2025.1653551,Metabolic-immune crosstalk in myocardial infarction: RLF and SMCHD1 identified as causal therapeutic targets via integrated lactylation-MR analysis.
+40251588,2025,10.1186/s12920-025-02135-2,Comprehensive analysis of diagnostic biomarkers related to histone acetylation in acute myocardial infarction.
+40635026,2025,10.1186/s13019-025-03525-4,Identification of lipid metabolism-related genes in myocardial infarction: implications for diagnosis and therapy.
+40866955,2025,10.1186/s12950-025-00462-w,Identification of neutrophil extracellular traps-related genes for the diagnosis of acute myocardial infarction based on bioinformatics and experimental verification.
+39845197,2025,10.1155/mi/2431090,Gene Expression Signatures of Smoking and Acute Myocardial Infarction: A Blood Transcriptome Analysis.
+40760666,2025,10.1186/s41065-025-00515-3,Identification and validation of ANXA3 and SOCS3 as biomarkers for acute myocardial infarction related to sphingolipid metabolism.
+41567222,2025,10.3389/fimmu.2025.1715216,Identification of immune-related genes in diagnosing hypercholesterolemia with myocardial infarction through bioinformatics analysis.
+39354722,2025,10.2174/0109298673265089231117054348,Bioinformatics-based Analysis and Verification of Chromatin Regulators and the Mechanism of Immune Infiltration Associated with Myocardial Infarction.
+41258366,2025,10.1038/s41598-025-24313-z,Exploring biomarkers related to coagulation and immunity in myocardial infarction based on bioinformatics.
+41170011,2025,10.14740/cr2090,"Glycolysis-Related Genes, S100A8 and CXCL1, Participate in Acute Myocardial Infarction by Regulating Immune Cell Infiltration."
+40672380,2025,10.3389/fcvm.2025.1513342,Disulfidptosis-related gene in acute myocardial infarction and its diagnostic value and functions based on bioinformatics analysis and machine learning.
+41059137,2025,10.3389/fgene.2025.1651794,Identification of platelet function-related genes in STEMI patients.
+40771115,2025,10.14744/anatoljcardiol.2025.5129,Identification of Biomarkers for Acute Myocardial Infarction Based on Cell Senescence Genes and Machine Learning.
+40415653,2025,10.4196/kjpp.24.431,Deciphering the role of nicotinamide metabolism and melanin-related genes in acute myocardial infarction: a machine learning approach integrating bioinformatics analysis.
+41271965,2025,10.1038/s41598-025-25391-9,Identification and validation of biomarkers associated with cellular senescence and demethylation in acute myocardial infarction.
+40169697,2025,10.1038/s41598-025-89125-7,Identification of biomarkers associated with M1 macrophages in the ST-segment elevation myocardial infarction through bioinformatics and machine learning approaches.
+41006634,2025,10.1038/s41598-025-18337-8,Differential expression of glucose metabolism and circadian rhythm-related genes in patients with acute myocardial infarction and their clinical significance.
+40231027,2025,10.3389/fcvm.2025.1516043,Neutrophil-related IL1R2 gene predicts the occurrence and early progression of myocardial infarction.
+40287718,2025,10.1186/s41065-025-00424-5,Identification of mitophagy-related genes in patients with acute myocardial infarction.
+40269003,2025,10.1038/s41598-025-94988-x,CDC6 as early biomarker for myocardial infarction with acute cellular senescence and repair mechanisms.
+40409241,2025,10.1016/j.clinsp.2025.100677,RPS27A as a potential clock-related diagnostic biomarker for myocardial infarction: Comprehensive bioinformatics analysis and experimental validation.
+40046960,2025,10.3389/fcvm.2025.1499157,Identification and validation of key genes associated with cell senescence in acute myocardial infarction.
+40133574,2025,10.1038/s41598-025-94820-6,Uncovering Hippo pathway-related biomarkers in acute myocardial infarction via scRNA-seq binding transcriptomics.
+39844993,2025,10.1016/j.heliyon.2024.e41534,Ferroptosis genes and ST-segment elevation myocardial infarction outcomes: A predictive signature.
+39893248,2025,10.1038/s41598-025-88568-2,Exploring potential biomarkers for acute myocardial infarction by combining circadian rhythm gene expression and immune cell infiltration.
+41462635,2025,10.3390/antiox14121435,Single-Cell Transcriptomics of Human Acute Myocardial Infarction Reveals Oxidative Stress-Associated Cardiomyocyte Subpopulations and Candidate Predictive Signatures.
+39889200,2025,10.1097/md.0000000000040817,Identification of potential biomarkers associated with cuproptosis and immune microenvironment analysis in acute myocardial infarction: A diagnostic accuracy study.
+41134682,2025,10.1049/syb2.70039,Novel Biomarker Identification for Acute Coronary Syndrome via Integrating WGCNA and Machine Learning.
+40181401,2025,10.1186/s12920-025-02129-0,FOSB is a key factor in the genetic link between inflammatory bowel disease and acute myocardial infarction: multiple bioinformatics analyses and validation.
+39495540,2025,10.23736/s2724-5683.24.06542-6,Discovery of five diagnostic biomarkers associated with immune cell infiltration in cases of acute myocardial infarction.
+40013238,2025,10.2147/jir.s495784,Identification of Cardiometabolic Protein Biomarkers for Acute Myocardial Infarction Using Olink Proteomics.
+41107998,2025,10.1186/s13019-025-03636-y,Differential expression of glycolysis-related genes and their potential immune mechanisms in acute myocardial infarction.
+40861421,2025,10.3389/fmolb.2025.1614350,"Identification and verification of biomarkers associated with neutrophils in acute myocardial infarction: integrated analysis of bulk RNA-seq, expression quantitative trait loci, and mendelian randomization."
+40685440,2025,10.1038/s41598-025-11957-0,Identification of clinical diagnostic and immune cell infiltration characteristics of acute myocardial infarction with machine learning approach.
+40933471,2025,10.1155/mi/5054377,Identification of Diagnostic Biomarkers for Myocardial Infarction Using Bioinformatics and Disulfidptosis-Targeted Computational Drug Discovery.
+40662135,2025,10.3389/fcvm.2025.1611668,"CLU, FOS, and CXCL8 as diagnostic biomarkers for heart failure progression post-acute myocardial infarction: an integrated RNA-Seq and multi-machine learning study."
+40575177,2025,10.1016/j.ahjo.2025.100554,Early diagnosis of acute myocardial infarction via hub genes identified by integrated weighted gene co-expression network analysis.
+40095893,2025,10.1111/jcmm.70469,GABARAPL1 Exerts Regulatory Effects on Hypoxia-Induced Pyroptosis in the Pathogenesis of Myocardial Infarction.
+40340571,2025,10.1186/s12883-025-04212-6,"Diagnostic biomarkers and immune infiltration profiles common to COVID-19, acute myocardial infarction and acute ischaemic stroke using bioinformatics methods and machine learning."
+40594763,2025,10.1038/s41598-025-05849-6,Identification of key genes associated with cellular aging and mitochondria in acute myocardial infarction.
+40433126,2025,10.3389/fcvm.2025.1531309,Bioinformatics analysis of JUP in patients with acute myocardial infarction and its potential application in clinical prognostic evaluation.
+41307202,2025,10.1002/iid3.70303,Unraveling the Clinical and Molecular Landscape of Myocardial Infarction in Behçet's Syndrome: A Comprehensive Analysis.
+39786668,2025,10.1007/s12265-024-10583-x,Senescence-related Genes as Prognostic Markers for STEMI Patients: LASSO Regression-Based Bioinformatics and External Validation.
+40093945,2025,10.2147/jir.s512476,Insights From m6A RNA Methylation: Biomarkers for Diagnosis of Acute Myocardial Infarction.
+40069854,2025,10.1186/s41065-025-00397-5,Identification of regulator gene and pathway in myocardial ischemia-reperfusion injury: a bioinformatics and biological validation study.
+40174368,2025,10.1016/j.bbrc.2025.151684,Identification and validation of m7G-related genes related to macrophage immunity in acute myocardial infarction through comprehensive bioinformatics analysis.
+39853712,2025,10.1002/advs.202406359,ACSL1 Aggravates Thromboinflammation by LPC/LPA Metabolic Axis in Hyperlipidemia Associated Myocardial Ischemia-Reperfusion Injury.
+40114920,2025,10.3389/fimmu.2025.1486961,Identification and validation of mitophagy-related genes in acute myocardial infarction and ischemic cardiomyopathy and study of immune mechanisms across different risk groups.
+39747134,2025,10.1038/s41598-024-79445-5,Downregulation of Gldc attenuates myocardial ischemia reperfusion injury in vitro by modulating Akt and NF-κB signalings.
+40922271,2025,10.1097/md.0000000000044352,Effect of dietary habits on multiple cardiovascular diseases: A comprehensive Mendelian randomization study.
+39991461,2025,10.2147/tcrm.s507435,Serum Periostin as a Novel Biomarker for Predicting 30-Day Major Adverse Cardiac Events After Off-Pump Coronary Artery Bypass Grafting.
+41143193,2025,10.3389/fcvm.2025.1559267,Associations of angiopoietin-like protein 7 with coronary collateral circulation and prognosis of patients with severe coronary artery stenosis.
+42973829,2026,10.3389/fcvm.2026.1904246,Cross-cohort blood transcriptome analysis identifies an eight-gene diagnostic index and inflammatory programs in acute myocardial infarction.
+43040081,2026,10.1007/s10238-026-02266-5,Integrative immune profiling and translational validation identify a myeloid inflammatory biomarker signature for acute myocardial infarction.
+41969666,2026,10.3389/fcvm.2026.1694872,Machine learning-derived identification of an obesity and lipid metabolism-related genes signature for the diagnosis and molecular typing of acute myocardial infarction.
+43207777,2026,10.3389/fcvm.2026.2011800,Identification and validation of diagnostic biomarkers related to mitochondrial transfer in acute myocardial infarction using transcriptomics and machine learning algorithms.
+42558451,2026,10.3389/fcimb.2026.1844856,Exploration of SOCS3 and HSPA1A in PANoptosis during acute myocardial infarction and chronic kidney disease.
+42428487,2026,10.3389/fcvm.2026.1836786,Succinylation-annotated genes in AMI: multi-omics and single-cell prioritization of ASGR2 and NPL.
+42210330,2026,10.1186/s13019-026-03972-7,Identification of biomarkers associated with mitochondria and macrophage polarization in acute myocardial infarction: a bioinformatics analysis and validation study.
+43115242,2026,10.3389/fcvm.2026.1837249,"Genetically supported associations between the gut microbiota and acute myocardial infarction: a multiomic analysis integrating Mendelian randomization, single-cell RNA sequencing, and RT-qPCR validation."
+41578497,2026,10.1097/md.0000000000046750,Identification of PANoptosis-related biomarkers in myocardial infarction via bioinformatics and single-cell analyses.
+42187743,2026,10.3390/biology15100781,Uncovering Potential Neutrophil-Related Biomarkers for Early AMI Diagnosis.
+43138222,2026,10.1371/journal.pone.0364058,Integrative network toxicology and transcriptomic analyses identify potential molecular associations between aspartame and acute myocardial infarction.
+42098867,2026,10.1186/s40246-026-00978-z,Single-cell and machine learning-integrated bulk RNA-seq analysis reveals TKT as an oxidative stress-associated diagnostic biomarker in acute myocardial infarction.
+42051519,2026,10.3389/fimmu.2026.1711521,Identification of key biomarkers for myocardial infarction by multi-omics analysis and machine learning.
+41459671,2026,10.1002/jbt.70663,"Integrating Single-Cell Sequencing, Machine Learning, and Molecular Docking to Elucidate the Molecular Network Linking Myocardial Infarction and DEHP Exposure."
+41657486,2026,10.3389/fcvm.2026.1643959,Clinically validated immune-related gene markers and molecular subtypes in acute myocardial infarction revealed by peripheral blood transcriptomics.
+42909027,2026,10.3389/fcvm.2026.1814910,Integrating transcriptomic analysis and experimental validation unravels autophagy- and lactylation-related gene signatures in acute myocardial infarction.
+42703103,2026,10.1002/mgg3.70284,Bioinformatics Analysis and Experimental Validation of Key Genes Associated With Hypoxia and Ischemia in Myocardial Infarction.
+42984507,2026,10.3389/fcvm.2026.1848328,Exploring biomarkers and regulatory mechanisms associated with 20 protein post-translational modifications in acute myocardial infarction based on transcriptomics.
+41526548,2026,10.1186/s43556-025-00387-z,"Early diagnostic biomarkers for acute myocardial infarction unveiled by metabolomics, Mendelian randomization, and machine learning."
+41538664,2026,10.1590/1414-431x2025e14989,Identification of anoikis-related biomarkers linking immune infiltration to acute myocardial infarction.
+42573649,2026,10.1007/s10142-026-02006-8,Integrative transcriptomic analysis and experimental validation identify GPR97 and PROK2 as novel genes upregulated in acute myocardial infarction.
+42974441,2026,10.2147/ccid.s620524,Integrated Transcriptomic and Single-Cell RNA Sequencing Analyses Identify Shared Inflammation-Related Candidate Genes in Psoriasis and Acute Myocardial Infarction.
+42495634,2026,10.3389/fimmu.2026.1797028,Uncovering the pivotal role of MYO6 in myocardial infarction: a multimodally validated diagnostic biomarker and immunotherapeutic target.
+42800848,2026,10.1186/s13019-026-04649-x,Identification and validation of brown adipocyte-related key genes in ST-segment elevated myocardial infarction.
+42549336,2026,10.2147/jir.s606393,Adipocytokine Pathway Dysregulation Characterizes Immune-Related Molecular Subtypes and Candidate Biomarkers in Myocardial Infarction.
+42310773,2026,10.1186/s13019-026-04421-1,"Identification of PANoptosis-related hub genes in acute myocardial infarction: diagnostic potential, immune correlates, and therapeutic insights."
+41222888,2026,10.1007/s11239-025-03205-z,Integrative transcriptomic analysis identifies an oxidative stress-associated diagnostic signature for myocardial infarction.
+43151005,2026,10.3389/fimmu.2026.1929293,Identification and molecular mechanism analysis of chronic pain-related biomarkers in peripheral blood classical monocytes of myocardial infarction based on single-cell RNA and bulk transcriptome sequencing.
+42460150,2026,10.3389/fgene.2026.1828693,Application of acute myocardial infarction-related key genes in noninvasive diagnosis: a comprehensive analysis based on transcriptome and single-cell transcriptome.
+42327787,2026,10.3389/fimmu.2026.1775092,Identification and analysis of diagnostic senescence-related gene signatures for acute myocardial infarction based on multi-omics data and machine learning.
+42211885,2026,10.1007/s10616-026-00979-9,Identification and validation of dyslipidemia and glutamate metabolism-associated gene diagnostic and therapeutic repurposing signature for Acute myocardial infarction patients: insights from integrative bioinformatic and multi-omic studies.
+42758768,2026,10.1371/journal.pone.0355694,The cGAS-STING pathway in acute myocardial infarction: Biomarker discovery and mechanistic insights.
+41768570,2026,10.3389/fcvm.2026.1755024,Uncovering mitochondrial dynamics-related genes as potential diagnostic biomarkers for acute myocardial infarction.
+42338730,2026,10.3389/fcvm.2026.1818245,Serum LRG1 as a non-invasive biomarker for identifying complex coronary anatomy in pre-angiography risk stratification.
+41906177,2026,10.1186/s41065-026-00671-0,Recognition and confirmation of key genes associated with nicotinamide metabolism in acute myocardial infarction.
+42450316,2026,10.3390/ijms27136050,Cross-Species Identification and Validation of Hub Genes and Potential Therapeutic Targets in Myocardial Infarction.
+42801235,2026,10.2147/ijgm.s597398,Diagnostic Value of Serum CXCL2 and Fibronectin-1 in Acute Myocardial Infarction and Their Association with Neutrophil Extracellular Trap Formation.
+40319218,2026,10.1007/s10528-025-11121-3,Identification of Endoplasmic Reticulum Stress-Related Genes in Acute Myocardial Infarction: A Bioinformatics Approach with Experimental Validation.
+42614148,2026,10.3389/fphar.2026.1893164,"Endothelial EPAS1 as a prognostic and therapeutic target in acute myocardial infarction: integrative bioinformatics, Mendelian randomization and experimental validation."
+41782887,2026,10.3389/fimmu.2026.1742618,"Potential of SP1 as a prognostic marker and therapeutic target in acute myocardial infarction: a bioinformatics, Mendelian randomization and experimental validation study."
+42453120,2026,10.3389/fcell.2026.1862249,STEAP4 drives immune dysregulation in myocardial infarction-NSCLC comorbidity.
+42640988,2026,10.1371/journal.pone.0356358,Identification of candidate macrophage-ferroptosis crosstalk genes associated with immune infiltration in myocardial infarction: A bioinformatics analysis.
+40828202,2026,10.1007/s10528-025-11211-2,Bioinformatics and Experimental Validation of Diagnostic Marker Genes for Myocardial Infarction and Analysis of Their Immune Cell Infiltration.
+42064846,2026,10.3389/fcvm.2026.1786276,Bridging environmental endocrine-disrupting chemicals and AMI: identification of MERTK as a potential diagnostic candidate for AMI via integrated bioinformatics and clinical validation.
+42049254,2026,10.1177/00368504261448304,Identification of immune-related genes shared between acute myocardial infarction and metabolic syndrome and construction of a diagnostic signature for acute myocardial infarction.
+42136960,2026,10.1155/humu/5486574,Role of Macrophage-Related Genes GAS7 and ZEB2 in Acute Myocardial Infarction Pathogenesis.
+42942156,2026,10.3390/ijms27209390,Cross-Disease Transcriptomic Signatures Shared by NAFLD and MI: Multicohort Machine-Learning Analysis and Exploratory IDI1 Expression Assessment.
+41694402,2026,10.3389/fimmu.2026.1727699,Mendelian randomization and transcriptome analysis reveal depression-driven regulatory patterns of the immune microenvironment in myocardial infarction and heart failure.
+41918590,2026,10.2147/jir.s594275,SULF1 and EPB41L3: Potential Biomarkers of Acute Myocardial Infarction and the Vascular Inflammatory Milieu.
+41679181,2026,10.1016/j.intimp.2026.116353,TREM1 as a master regulator of mitophagy-pyroptosis crosstalk in myocardial infarction: A dual-target strategy for precision therapy.
+41968706,2026,10.2174/0118715303431252260315125017,An Integrative Analysis of the Role of Mitophagy in Comorbid Myocardial Infarction and Type 2 Diabetes Mellitus.
+41764607,2026,10.2174/0115665232440699251209120654,Discovery of Genes Related to Cuproptosis and Mitophagy to Improve Myocardial Infarction Diagnosis and Treatment.
+39950480,2026,10.2174/0118715303374928250130113050,Screening Co-Diagnostic Genes for Lung Adenocarcinoma and Myocardial Infarction and Analysis of the Molecular Functions and Drug Value of the Genes.
+41928272,2026,10.1186/s12967-026-08065-6,TKT inhibition attenuates cardiac fibrosis in myocardial infarction through deactivating AKT signaling pathway.
+40795764,2026,10.1159/000547896,Identification of Hypoxia-Related Genes in Human Myocardial Infarction and Cancers.
+42265766,2026,10.1111/jcmm.71240,Potential Relationship Between YTHDF3 and CFTR in Myocardial Ischemia-Reperfusion Injury.
+42135635,2026,10.1186/s12872-026-05822-9,Identification of key genes related to macrophages and metabolic reprogramming in myocardial infarct based on single-cell and bulk transcriptomics data and experimental validation.
+42092162,2026,10.1038/s41598-026-51826-y,Integrative transcriptomic and machine learning approach reveals key DDR genes and predictors of ami risk in the Bangladeshi population.
+41857782,2026,10.1186/s41065-026-00667-w,Cuproptosis of endothelial cells in a hypoxic environment: from molecular classification to PMAIP1-targeted intervention.
+43107451,2026,10.21542/gcsp.2026.45,Inflammatory cytokine signatures and factors associated with cardiogenic shock in acute coronary syndrome: Insights from an observational study.
+43150676,2027,10.1080/20565623.2026.2702984,Integrative analysis of MYBPC3 expression and circulating cMyBP-C reveals diagnostic significance in acute myocardial infarction.
