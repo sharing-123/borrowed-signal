@@ -139,7 +139,7 @@ We first meant to test whether D was above zero. The development cohorts put it 
 - The infarction controls had stable coronary disease and the other controls were healthy, which favours sepsis and trauma in raw numbers. Random partners reduce that problem and may not remove it.
 - The cohorts differ in severity, age, platform and time of sampling.
 - A program read the genes from the articles. In a second sample of 295 pairs, 14 were wrong. That sample had one reading and still awaits an independent second reader.
-- The study was not preregistered. The hashes show what was fixed, and nobody outside the team witnessed when.
+- The study was not preregistered. The hashes show what was fixed, and nobody outside the team witnessed when. A [record on OSF](https://osf.io/db6p9) was added after the analysis and says so.
 - An average over hundreds of genes does not rule out one good combination.
 
 Nothing here is a diagnostic test, and nothing here should change how a patient is treated.
