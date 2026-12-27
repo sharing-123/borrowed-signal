@@ -1,0 +1,36 @@
+{
+  "title": "Borrowed Signal: blood genes for myocardial infarction tested in sepsis and trauma",
+  "upload_type": "software",
+  "description": "A Python package, gene tables, a frozen protocol and an interactive presentation. They compare 739 genes that 267 articles proposed as blood markers of myocardial infarction with matched random genes, in infarction, sepsis and severe trauma.",
+  "creators": [
+    {
+      "name": "Liastuti, Lies Dina",
+      "orcid": "0000-0002-0489-3665"
+    },
+    {
+      "name": "Rafi, Muhammad Allam",
+      "orcid": "0009-0000-3771-4486"
+    },
+    {
+      "name": "Suwana, Averina Geffanie",
+      "orcid": "0000-0002-8514-7196"
+    }
+  ],
+  "license": "mit",
+  "access_right": "open",
+  "keywords": [
+    "myocardial infarction",
+    "sepsis",
+    "trauma",
+    "gene expression",
+    "biomarkers",
+    "specificity"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "https://osf.io/db6p9",
+      "relation": "isDocumentedBy",
+      "resource_type": "other"
+    }
+  ]
+}

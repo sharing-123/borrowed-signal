@@ -9,6 +9,7 @@ from pathlib import Path
 import numpy as np
 import pandas as pd
 
+__version__ = "1.0.0"
 HERE = Path(__file__).resolve().parent
 MI, SEPSIS, TRAUMA = "mi_gse123342", "sepsis_gse65682", "trauma_gse36809"
 MARGIN = -0.02

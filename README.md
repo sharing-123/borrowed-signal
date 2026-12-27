@@ -9,6 +9,8 @@
   <a href="https://colab.research.google.com/github/sharing-123/borrowed-signal/blob/main/borrowed_signal.ipynb"><img src="https://img.shields.io/badge/Open_in-Colab-e6bb6d?style=for-the-badge&labelColor=081130&logo=googlecolab&logoColor=e6bb6d" alt="Open the notebook in Colab"></a>
   <a href="https://github.com/sharing-123/borrowed-signal/actions/workflows/ci.yml"><img src="https://img.shields.io/github/actions/workflow/status/sharing-123/borrowed-signal/ci.yml?style=for-the-badge&label=Numbers_checked&labelColor=081130&color=1f4fc4" alt="Tests"></a>
   <a href="data"><img src="https://img.shields.io/badge/Genes-739_from_267_papers-b3123a?style=for-the-badge&labelColor=081130" alt="739 genes from 267 papers"></a>
+  <a href="https://osf.io/db6p9"><img src="https://img.shields.io/badge/Record-OSF_db6p9-1f4fc4?style=for-the-badge&labelColor=081130" alt="Retrospective record on OSF"></a>
+  <a href="https://pypi.org/project/borrowed-signal/"><img src="https://img.shields.io/pypi/v/borrowed-signal?style=for-the-badge&label=PyPI&labelColor=081130&color=1f4fc4" alt="Version on PyPI"></a>
   <a href="LICENSE"><img src="https://img.shields.io/badge/License-MIT-1f4fc4?style=for-the-badge&labelColor=081130" alt="MIT licence"></a>
 </p>
 
@@ -75,12 +77,10 @@ These data do not show that the genes are better markers of sepsis. The interval
 
 ## Test your own genes
 
-The fastest way is the [notebook](https://colab.research.google.com/github/sharing-123/borrowed-signal/blob/main/borrowed_signal.ipynb), which runs in the browser and already shows every result. On your own machine you need Python 3.11 or later with pandas.
+The fastest way is the [notebook](https://colab.research.google.com/github/sharing-123/borrowed-signal/blob/main/borrowed_signal.ipynb), which runs in the browser and already shows every result. On your own machine you need Python 3.11 or later. The gene tables come with the package.
 
 ```bash
-git clone https://github.com/sharing-123/borrowed-signal
-cd borrowed-signal
-pip install pandas
+pip install borrowed-signal
 ```
 
 ```python
@@ -147,6 +147,8 @@ Nothing here is a diagnostic test, and nothing here should change how a patient 
 ## Check it yourself
 
 ```bash
+git clone https://github.com/sharing-123/borrowed-signal
+cd borrowed-signal
 pip install pandas pytest
 pytest
 ```
