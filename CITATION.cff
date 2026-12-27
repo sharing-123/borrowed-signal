@@ -6,12 +6,15 @@ authors:
   - family-names: Liastuti
     given-names: Lies Dina
     orcid: https://orcid.org/0000-0002-0489-3665
+    affiliation: "Faculty of Medicine, Universitas Indonesia; National Cardiovascular Center Harapan Kita; Cipto Mangunkusumo National Referral Hospital, Jakarta, Indonesia"
   - family-names: Rafi
     given-names: Muhammad Allam
     orcid: https://orcid.org/0009-0000-3771-4486
+    affiliation: "Faculty of Medicine, Universitas Indonesia, Jakarta, Indonesia"
   - family-names: Suwana
     given-names: Averina Geffanie
     orcid: https://orcid.org/0000-0002-8514-7196
+    affiliation: "Faculty of Medicine, Universitas Indonesia; National Cardiovascular Center Harapan Kita, Jakarta, Indonesia"
 doi: 10.5281/zenodo.25681389
 repository-code: https://github.com/sharing-123/borrowed-signal
 url: https://sharing-123.github.io/borrowed-signal/
