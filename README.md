@@ -11,6 +11,7 @@
   <a href="data"><img src="https://img.shields.io/badge/Genes-739_from_267_papers-b3123a?style=for-the-badge&labelColor=081130" alt="739 genes from 267 papers"></a>
   <a href="https://osf.io/db6p9"><img src="https://img.shields.io/badge/Record-OSF_db6p9-1f4fc4?style=for-the-badge&labelColor=081130" alt="Retrospective record on OSF"></a>
   <a href="https://pypi.org/project/borrowed-signal/"><img src="https://img.shields.io/pypi/v/borrowed-signal?style=for-the-badge&label=PyPI&labelColor=081130&color=1f4fc4" alt="Version on PyPI"></a>
+  <a href="https://doi.org/10.5281/zenodo.25681389"><img src="https://img.shields.io/badge/DOI-10.5281/zenodo.25681389-1f4fc4?style=for-the-badge&labelColor=081130" alt="DOI 10.5281/zenodo.25681389"></a>
   <a href="LICENSE"><img src="https://img.shields.io/badge/License-MIT-1f4fc4?style=for-the-badge&labelColor=081130" alt="MIT licence"></a>
 </p>
 
@@ -167,7 +168,7 @@ The tests recompute the main estimates from the gene tables and compare them wit
 <tr>
 <td width="68%">
 
-Please cite this work as Liastuti LD, Rafi MA, Suwana AG. Published blood-gene markers of myocardial infarction perform at least as well for sepsis and trauma in an audit against matched random genes. 2026. GitHub offers the same entry under *Cite this repository*.
+Please cite this work as Liastuti LD, Rafi MA, Suwana AG. Published blood-gene markers of myocardial infarction perform at least as well for sepsis and trauma in an audit against matched random genes. 2026. [doi.org/10.5281/zenodo.25681389](https://doi.org/10.5281/zenodo.25681389). GitHub offers the same entry under *Cite this repository*.
 
 Expression data come from the [Gene Expression Omnibus](https://www.ncbi.nlm.nih.gov/geo/) and the articles were found through [Europe PMC](https://europepmc.org/). The body and vessels are from the [HuBMAP Human Reference Atlas](https://humanatlas.io/3d-reference-library), CC BY 4.0, simplified and recoloured. The page uses [three.js](https://threejs.org/), Cormorant and Instrument Sans, whose licences are in [docs/vendor](docs/vendor).
 
