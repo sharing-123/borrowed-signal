@@ -85,7 +85,6 @@ rows = [(f, h, "yes" if (ROOT / "frozen" / f).exists() else "no") for f, h in s[
 pd.DataFrame(rows, columns=["file", "sha256", "in_repository"]).to_csv(ROOT / "frozen/hashes.csv", index=False, lineterminator="\n")
 print({k: v for k, v in out.items() if k in ("flow", "panels", "scores", "mmp25_external", "mi_specific_candidates")})
 
-# What the 3D page draws. Every bead on it is one of these rows.
 x = pd.read_csv(ROOT / "data/genes_external.csv", index_col="gene")
 x = x[x.published == 1].sort_values("articles", ascending=False)
 lock = lambda c: x[c].where(x.direction > 0, 1 - x[c]).round(3)

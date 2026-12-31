@@ -13,7 +13,6 @@ __version__ = "1.0.0"
 HERE = Path(__file__).resolve().parent
 MI, SEPSIS, TRAUMA = "mi_gse123342", "sepsis_gse65682", "trauma_gse36809"
 MARGIN = -0.02
-# These genes build the leukocyte scores, so they stay out of the adjusted analysis.
 LEUKOCYTE = """CSF3R FCGR3B CXCR2 CXCR1 VNN2 MNDA FPR1 TREM1 MME CD3D CD3E CD2 LCK IL7R CD27 CCR7 TCF7 CD79A MS4A1
 CD14 CSF1R CD163 LILRB4 CX3CR1""".split()
 
